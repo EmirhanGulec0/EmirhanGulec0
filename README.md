@@ -6,11 +6,12 @@
 
 ### What I work on
 
-| Microcontrollers | Peripherals | Tools |
+| Design | Peripherals | Tools |
 |---|---|---|
 | **C** on **ARM Cortex-M4** (TM4C123G, STM32F4) | GPIO, external and timer interrupts | Code Composer Studio, TivaWare |
 | Direct register access and vendor libraries | **UART** packet protocol, **ADC** | STM32 HAL |
 | Interrupt-driven timing, button debouncing | HD44780 character LCD in 4-bit mode | Git |
+| **VHDL** on **FPGA** (Basys3, Artix-7): Mealy FSM design | Button filtering, 7-segment display | Vivado, self-checking testbenches |
 
 ---
 
@@ -24,6 +25,14 @@
 15 TM4C123G projects in C: LCD driver, debounced buttons, a timer-interrupt clock, a <b>UART packet protocol</b> and <b>temperature telemetry</b> from the internal ADC sensor.<br>
 <sub><code>C</code> <code>ARM Cortex-M4</code> <code>UART</code> <code>ADC</code> <code>Interrupts</code></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/Double-Confirm-Command-Validator-FPGA-VHDL"><img src="assets/fpga.png" alt="State diagram of the command validator"></a>
+<h4><a href="https://github.com/EmirhanGulec0/Double-Confirm-Command-Validator-FPGA-VHDL">Double-Confirm Command Validator</a></h4>
+<b>VHDL</b> Mealy state machine for the Basys3 that filters button bounce and tells short, long and double presses apart. 59 of 59 patterns pass in simulation, using 68 LUTs.<br>
+<sub><code>VHDL</code> <code>FPGA</code> <code>Basys3</code> <code>FSM</code> <code>Vivado</code></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/EmirhanGulec0/Stm32_Code-">STM32 HAL Exercises</a></h4>
 STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single-channel <b>ADC</b> reading and multi-channel ADC with the internal voltage reference.<br>
@@ -40,6 +49,8 @@ STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single
 ![ARM](https://img.shields.io/badge/ARM_Cortex--M4-0091BD?style=flat-square&logo=arm&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![Tiva C](https://img.shields.io/badge/Tiva_C-TM4C123G-CC0000?style=flat-square)
+![VHDL](https://img.shields.io/badge/VHDL-5E4C8A?style=flat-square)
+![Vivado](https://img.shields.io/badge/Vivado-Basys3-F2A900?style=flat-square)
 ![Code Composer Studio](https://img.shields.io/badge/Code_Composer_Studio-TI-CC0000?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
