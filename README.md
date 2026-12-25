@@ -12,6 +12,7 @@
 | Direct register access and vendor libraries | **UART** packet protocol, **ADC** | STM32 HAL |
 | Interrupt-driven timing, button debouncing | HD44780 character LCD in 4-bit mode | Git |
 | **VHDL** on **FPGA** (Basys3, Artix-7): Mealy FSM design | Button filtering, 7-segment display | Vivado, self-checking testbenches |
+| **Autonomous vehicles**: docking, line following, sensor software | Camera, LiDAR, RFID, UART, PWM | Raspberry Pi, Arduino |
 | **Rocket avionics**: sensor tests, block diagrams, separation algorithm | Pressure sensor, IMU, GPS, LoRa | Arduino, STM32 |
 | **Energy system modelling**: thermoelectric generator on a vehicle exhaust | MPPT converter, battery management (simulation) | MATLAB, Simulink |
 
@@ -20,6 +21,20 @@
 ### Featured projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/Teknofest-Autonomous-Forklift"><img src="assets/forklift.jpg" alt="Autonomous vehicle with its roller conveyor frame"></a>
+<h4><a href="https://github.com/EmirhanGulec0/Teknofest-Autonomous-Forklift">TEKNOFEST Autonomous Forklift</a></h4>
+Embedded software for sensors and peripherals, and <b>docking by camera line following</b> (Miras Team, 2025). <b>4th place in Türkiye</b> and the <b>Most Original Design Award</b>.<br>
+<sub><code>Raspberry Pi</code> <code>Arduino</code> <code>Camera</code> <code>LiDAR</code> <code>RFID</code> <code>UART</code> <code>PWM</code></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/Teknofest-Rocket-Avionics"><img src="assets/rocket.jpg" alt="Breadboard test of the MPU6050 sensor with the LED on"></a>
+<h4><a href="https://github.com/EmirhanGulec0/Teknofest-Rocket-Avionics">TEKNOFEST Rocket Avionics</a></h4>
+Avionics software tests and block diagrams for a mid-altitude rocket (R Rocket Team, 2024): <b>pressure</b>, <b>accelerometer/gyroscope</b> and <b>GPS over LoRa</b> tests. The team reached the Critical Design Report stage.<br>
+<sub><code>Arduino</code> <code>STM32</code> <code>MPU6050</code> <code>BMP280</code> <code>GPS</code> <code>LoRa</code></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/EmirhanGulec0/Tiva_m4"><img src="assets/tiva.jpg" alt="Tiva C LaunchPad driving a 16x2 LCD"></a>
@@ -36,19 +51,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/EmirhanGulec0/Teknofest-Rocket-Avionics"><img src="assets/rocket.jpg" alt="Breadboard test of the MPU6050 sensor with the LED on"></a>
-<h4><a href="https://github.com/EmirhanGulec0/Teknofest-Rocket-Avionics">TEKNOFEST Rocket Avionics</a></h4>
-Avionics software tests and block diagrams for a mid-altitude rocket (R Rocket Team, 2024): <b>pressure</b>, <b>accelerometer/gyroscope</b> and <b>GPS over LoRa</b> tests. The team reached the Critical Design Report stage.<br>
-<sub><code>Arduino</code> <code>STM32</code> <code>MPU6050</code> <code>BMP280</code> <code>GPS</code> <code>LoRa</code></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL"><img src="assets/teg.png" alt="Simulation output: share of the daytime running light energy covered by the TEGs"></a>
 <h4><a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL">TEG Exhaust Waste-Heat Recovery</a></h4>
 Design project and basis of a <b>TÜBİTAK 2209-A</b> proposal: a <b>MATLAB/Simulink</b> model that turns exhaust heat into power for daytime running lights and finds how many TEG units are needed.<br>
 <sub><code>MATLAB</code> <code>Simulink</code> <code>MPPT</code> <code>Battery</code> <code>WLTC</code></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/EmirhanGulec0/Stm32_Code-">STM32 HAL Exercises</a></h4>
 STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single-channel <b>ADC</b> reading and multi-channel ADC with the internal voltage reference.<br>
