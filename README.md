@@ -40,7 +40,7 @@ STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single
 <sub><code>C</code> <code>STM32F4</code> <code>HAL</code> <code>EXTI</code> <code>ADC</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL"><img src="assets/teg.png" alt="Thermoelectric generator unit clamped onto an exhaust pipe"></a>
+<a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL"><img src="assets/teg.png" alt="Simulation output: share of the daytime running light energy covered by the TEGs"></a>
 <h4><a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL">TEG Exhaust Waste-Heat Recovery</a></h4>
 Design project and basis of a <b>TÜBİTAK 2209-A</b> proposal: a <b>MATLAB/Simulink</b> model that turns exhaust heat into power for daytime running lights and finds how many TEG units are needed.<br>
 <sub><code>MATLAB</code> <code>Simulink</code> <code>MPPT</code> <code>Battery</code> <code>WLTC</code></sub>
