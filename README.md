@@ -1,16 +1,67 @@
-## Hi there 👋
+<h1>Hi, I'm Emirhan</h1>
 
-<!--
-**EmirhanGulec0/EmirhanGulec0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**4th-year Electrical and Electronics Engineering student** at **Sakarya University**, interested in **embedded software**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+| Microcontrollers | Peripherals | Tools |
+|---|---|---|
+| **C** on **ARM Cortex-M4** (TM4C123G, STM32F4) | GPIO, external and timer interrupts | Code Composer Studio, TivaWare |
+| Direct register access and vendor libraries | **UART** packet protocol, **ADC** | STM32 HAL |
+| Interrupt-driven timing, button debouncing | HD44780 character LCD in 4-bit mode | Git |
+
+---
+
+### Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/Tiva_m4"><img src="assets/tiva.jpg" alt="Tiva C LaunchPad driving a 16x2 LCD"></a>
+<h4><a href="https://github.com/EmirhanGulec0/Tiva_m4">Tiva C Embedded Projects</a></h4>
+15 TM4C123G projects in C: LCD driver, debounced buttons, a timer-interrupt clock, a <b>UART packet protocol</b> and <b>temperature telemetry</b> from the internal ADC sensor.<br>
+<sub><code>C</code> <code>ARM Cortex-M4</code> <code>UART</code> <code>ADC</code> <code>Interrupts</code></sub>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/EmirhanGulec0/Stm32_Code-">STM32 HAL Exercises</a></h4>
+STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single-channel <b>ADC</b> reading and multi-channel ADC with the internal voltage reference.<br>
+<sub><code>C</code> <code>STM32F4</code> <code>HAL</code> <code>EXTI</code> <code>ADC</code></sub>
+</td>
+</tr>
+</table>
+
+---
+
+### Tools
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![ARM](https://img.shields.io/badge/ARM_Cortex--M4-0091BD?style=flat-square&logo=arm&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![Tiva C](https://img.shields.io/badge/Tiva_C-TM4C123G-CC0000?style=flat-square)
+![Code Composer Studio](https://img.shields.io/badge/Code_Composer_Studio-TI-CC0000?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Built with AI
+
+Desktop apps made through AI-assisted development:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/Pomodoro_01"><img src="assets/pomodoro.jpg" alt="WorkX Pomodoro timer"></a>
+<h4><a href="https://github.com/EmirhanGulec0/Pomodoro_01">Pomodoro (WorkX)</a></h4>
+Pomodoro timer for Windows with task tracking, a daily goal, 7-day statistics and a compact window.<br>
+<sub><code>Go</code> <code>Win32</code></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/Tiva_m4#desktop-app"><img src="assets/uart-app.png" alt="TM4C UART desktop app"></a>
+<h4><a href="https://github.com/EmirhanGulec0/Tiva_m4#desktop-app">TM4C UART Desktop App</a></h4>
+Windows companion app for the Tiva board: sets the clock, sends text to the LCD and shows the temperature.<br>
+<sub><code>C#</code> <code>SharpDevelop</code> <code>UART</code></sub>
+</td>
+</tr>
+</table>
