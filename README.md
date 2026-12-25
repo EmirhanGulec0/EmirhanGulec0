@@ -12,6 +12,7 @@
 | Direct register access and vendor libraries | **UART** packet protocol, **ADC** | STM32 HAL |
 | Interrupt-driven timing, button debouncing | HD44780 character LCD in 4-bit mode | Git |
 | **VHDL** on **FPGA** (Basys3, Artix-7): Mealy FSM design | Button filtering, 7-segment display | Vivado, self-checking testbenches |
+| **Energy system modelling**: thermoelectric generator on a vehicle exhaust | MPPT converter, battery management (simulation) | MATLAB, Simulink |
 
 ---
 
@@ -38,6 +39,12 @@
 STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single-channel <b>ADC</b> reading and multi-channel ADC with the internal voltage reference.<br>
 <sub><code>C</code> <code>STM32F4</code> <code>HAL</code> <code>EXTI</code> <code>ADC</code></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL"><img src="assets/teg.png" alt="Thermoelectric generator unit clamped onto an exhaust pipe"></a>
+<h4><a href="https://github.com/EmirhanGulec0/TEG-Exhaust-Waste-Heat-DRL">TEG Exhaust Waste-Heat Recovery</a></h4>
+Design project and basis of a <b>TÜBİTAK 2209-A</b> proposal: a <b>MATLAB/Simulink</b> model that turns exhaust heat into power for daytime running lights and finds how many TEG units are needed.<br>
+<sub><code>MATLAB</code> <code>Simulink</code> <code>MPPT</code> <code>Battery</code> <code>WLTC</code></sub>
+</td>
 </tr>
 </table>
 
@@ -52,6 +59,7 @@ STM32F4 exercises in C: GPIO output, multiple <b>external interrupts</b>, single
 ![VHDL](https://img.shields.io/badge/VHDL-5E4C8A?style=flat-square)
 ![Vivado](https://img.shields.io/badge/Vivado-Basys3-F2A900?style=flat-square)
 ![Code Composer Studio](https://img.shields.io/badge/Code_Composer_Studio-TI-CC0000?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-Simulink-0076A8?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
